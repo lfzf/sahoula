@@ -1,6 +1,6 @@
-// اكتب بريدكم بين علامتي التنصيص قبل النشر
-js
+// اكتب بريدكم بين علامتي التنصيص قبل النشرر
 const CONTACT_EMAIL = "xxalharbi66@gmail.com";
+
 
 const form = document.getElementById("contact");
 if (form) {
